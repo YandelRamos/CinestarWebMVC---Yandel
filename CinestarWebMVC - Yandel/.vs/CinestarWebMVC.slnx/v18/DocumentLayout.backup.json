@@ -1,0 +1,280 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|d:\\tarea onpe y cinestar\\cinestarwebmvc\\cinestarwebmvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|solutionrelative:cinestarwebmvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|d:\\tarea onpe y cinestar\\cinestarwebmvc\\cinestarwebmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|solutionrelative:cinestarwebmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|d:\\tarea onpe y cinestar\\cinestarwebmvc\\cinestarwebmvc\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|solutionrelative:cinestarwebmvc\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|d:\\tarea onpe y cinestar\\cinestarwebmvc\\cinestarwebmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|solutionrelative:cinestarwebmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|d:\\tarea onpe y cinestar\\cinestarwebmvc\\cinestarwebmvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|solutionrelative:cinestarwebmvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|d:\\tarea onpe y cinestar\\cinestarwebmvc\\cinestarwebmvc\\views\\home\\peliculas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|solutionrelative:cinestarwebmvc\\views\\home\\peliculas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|d:\\tarea onpe y cinestar\\cinestarwebmvc\\cinestarwebmvc\\views\\home\\pelicula.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|solutionrelative:cinestarwebmvc\\views\\home\\pelicula.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|d:\\tarea onpe y cinestar\\cinestarwebmvc\\cinestarwebmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|solutionrelative:cinestarwebmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|d:\\tarea onpe y cinestar\\cinestarwebmvc\\cinestarwebmvc\\views\\home\\cines.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|solutionrelative:cinestarwebmvc\\views\\home\\cines.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|d:\\tarea onpe y cinestar\\cinestarwebmvc\\cinestarwebmvc\\views\\home\\cine.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|solutionrelative:cinestarwebmvc\\views\\home\\cine.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|d:\\tarea onpe y cinestar\\cinestarwebmvc\\cinestarwebmvc\\models\\cine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|solutionrelative:cinestarwebmvc\\models\\cine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|d:\\tarea onpe y cinestar\\cinestarwebmvc\\cinestarwebmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|solutionrelative:cinestarwebmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|d:\\tarea onpe y cinestar\\cinestarwebmvc\\cinestarwebmvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|solutionrelative:cinestarwebmvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|d:\\tarea onpe y cinestar\\cinestarwebmvc\\cinestarwebmvc\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|solutionrelative:cinestarwebmvc\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|d:\\tarea onpe y cinestar\\cinestarwebmvc\\cinestarwebmvc\\models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|solutionrelative:cinestarwebmvc\\models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|d:\\tarea onpe y cinestar\\cinestarwebmvc\\cinestarwebmvc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E11BD33B-FDE6-0F42-B77D-52EDCFC69790}|CinestarWebMVC\\CinestarWebMVC.csproj|solutionrelative:cinestarwebmvc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "CinestarWebMVC\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "CinestarWebMVC\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T00:43:45.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Program.cs",
+              "RelativeDocumentMoniker": "CinestarWebMVC\\Program.cs",
+              "ToolTip": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Program.cs",
+              "RelativeToolTip": "CinestarWebMVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T00:43:24.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Cine.cs",
+              "DocumentMoniker": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Models\\Cine.cs",
+              "RelativeDocumentMoniker": "CinestarWebMVC\\Models\\Cine.cs",
+              "ToolTip": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Models\\Cine.cs",
+              "RelativeToolTip": "CinestarWebMVC\\Models\\Cine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T22:31:31.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Pelicula.cshtml",
+              "DocumentMoniker": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Views\\Home\\Pelicula.cshtml",
+              "RelativeDocumentMoniker": "CinestarWebMVC\\Views\\Home\\Pelicula.cshtml",
+              "ToolTip": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Views\\Home\\Pelicula.cshtml",
+              "RelativeToolTip": "CinestarWebMVC\\Views\\Home\\Pelicula.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T23:12:47.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Cine.cshtml",
+              "DocumentMoniker": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Views\\Home\\Cine.cshtml",
+              "RelativeDocumentMoniker": "CinestarWebMVC\\Views\\Home\\Cine.cshtml",
+              "ToolTip": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Views\\Home\\Cine.cshtml",
+              "RelativeToolTip": "CinestarWebMVC\\Views\\Home\\Cine.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T22:52:16.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Cines.cshtml",
+              "DocumentMoniker": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Views\\Home\\Cines.cshtml",
+              "RelativeDocumentMoniker": "CinestarWebMVC\\Views\\Home\\Cines.cshtml",
+              "ToolTip": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Views\\Home\\Cines.cshtml",
+              "RelativeToolTip": "CinestarWebMVC\\Views\\Home\\Cines.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T22:28:50.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CinestarWebMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CinestarWebMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T22:28:44.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CinestarWebMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CinestarWebMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T22:29:26.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "CinestarWebMVC\\appsettings.json",
+              "ToolTip": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\appsettings.json",
+              "RelativeToolTip": "CinestarWebMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-22T22:49:49.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CinestarWebMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CinestarWebMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T22:37:32.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "CinestarWebMVC\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "CinestarWebMVC\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T00:12:06.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "CinestarWebMVC\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "CinestarWebMVC\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T23:36:05.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Peliculas.cshtml",
+              "DocumentMoniker": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Views\\Home\\Peliculas.cshtml",
+              "RelativeDocumentMoniker": "CinestarWebMVC\\Views\\Home\\Peliculas.cshtml",
+              "ToolTip": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Views\\Home\\Peliculas.cshtml",
+              "RelativeToolTip": "CinestarWebMVC\\Views\\Home\\Peliculas.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T22:48:34.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "CinestarWebMVC\\appsettings.Development.json",
+              "ToolTip": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\appsettings.Development.json",
+              "RelativeToolTip": "CinestarWebMVC\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-22T23:00:12.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Pelicula.cs",
+              "DocumentMoniker": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Models\\Pelicula.cs",
+              "RelativeDocumentMoniker": "CinestarWebMVC\\Models\\Pelicula.cs",
+              "ToolTip": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Models\\Pelicula.cs",
+              "RelativeToolTip": "CinestarWebMVC\\Models\\Pelicula.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T22:31:18.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CinestarWebMVC\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\tarea onpe y cinestar\\CinestarWebMVC\\CinestarWebMVC\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CinestarWebMVC\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-22T23:00:31.568Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

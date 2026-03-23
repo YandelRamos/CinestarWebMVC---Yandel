@@ -1,0 +1,16 @@
+﻿@model CinestarWebMVC.Models.PeliculasViewModel
+<br />
+<h1>@ViewBag.Titulo</h1>
+<br />
+@foreach (var p in Model.ListaPeliculas)
+{
+    <div class="contenido-pelicula">
+        <div class="datos-pelicula">
+            <h2>@p.Titulo</h2><br />
+            <p>@p.Sinopsis</p><br />
+            <a asp-action="Pelicula" asp-route-id="@p.Id"><img src="~/img/varios/btn-mas-info.jpg" width="120" height="30" /></a>
+            <a href="https://www.youtube.com/watch?v=@p.Link" target="_blank"><img src="~/img/varios/btn-trailer.jpg" width="120" height="30" /></a>
+        </div>
+        <img src="~/img/pelicula/@(p.Id).jpg" width="160" height="226" />
+    </div>
+}
